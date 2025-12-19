@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form class="formulario">
+        <h2>Formulario de Registro</h2>
+
+        <!-- Nombre -->
+        <label>Nombre</label>
+        <input type="text" placeholder="Ingrese su nombre" required>
+
+        <!-- Cargo -->
+        <label>Cargo</label>
+        <input type="text" placeholder="Ingrese su cargo" required>
+
+        <!-- Domicilio -->
+        <label>Domicilio</label>
+        <input type="text" placeholder="Ingrese su domicilio" required>
+
+        <!-- Fecha de nacimiento -->
+        <label>Fecha de Nacimiento</label>
+        <input type="date" required>
+
+        <!-- Email -->
+        <label>E-mail</label>
+        <input type="email" placeholder="correo@ejemplo.com" required>
+
+        <!-- Área -->
+        <label>Área</label>
+        <select required>
+            <option value="">Seleccione un área</option>
+            <option>Administración</option>
+            <option>Soporte</option>
+            <option>Contabilidad</option>
+            <option>Recursos Humanos</option>
+        </select>
+
+        <button type="submit">Registrar</button>
+    </form>
+
+</body>
+</html>
